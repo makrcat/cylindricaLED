@@ -3,8 +3,8 @@ from PIL import Image, ImageOps, ImageSequence
 input_img = "rick.gif"
 output_path = "rick.bin"
 
-image_w = 600
-image_h = 338
+image_w = 220
+image_h = 165
 
 num = 203
 leds_per_turn = 19.2  # manual calibration

@@ -10,7 +10,7 @@ num_leds = 203
 bytes_per_led = 3
 bytes_per_frame = num_leds * bytes_per_led
 
-frames_per_second = 30
+frames_per_second = 15
 frame_time_us = 1000000 // frames_per_second  # microseconds
 
 np = NeoPixel(Pin(data_pin, Pin.OUT), num_leds)
