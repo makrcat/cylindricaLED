@@ -14,6 +14,6 @@ while True:
     for i in range(NUM_LEDS):
         np[i] = color
         np.write()
-        time.sleep_ms(40)
+        time.sleep_ms(20)
         np[i] = (0, 0, 0)
 
