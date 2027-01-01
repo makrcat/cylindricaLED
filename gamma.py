@@ -1,8 +1,9 @@
 GAMMA = 2.2
 BRIGHTNESS = 0.04
 
-# had claude do this. idk what it does but it works
 # OK YOU DO NEED THIS FOR BRIGHTNESS
+# OR ELSE 203 leds pulls 12.2 Amps.
+
 def correct_channel(value):
     fraction = value / 255
     c_fraction = fraction ** GAMMA
