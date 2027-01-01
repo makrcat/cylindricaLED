@@ -10,8 +10,6 @@ num = 203
 leds_per_turn = 19.2  # manual calibration
 physical_rows = 11
 
-brightness = 0.8
-
 each_rect_w = image_w / leds_per_turn
 each_rect_h = image_h / physical_rows
 
@@ -66,7 +64,7 @@ with open(output_path, "wb") as output_file:
             left, top = get_rect_topleft(led_number)
             gray = average_rectangle(resized_image, left, top)
 
-            levels[led_number] = round(gray * brightness)
+            levels[led_number] = round(gray)
 
         output_file.write(levels)
 

@@ -10,8 +10,6 @@ num = 203
 leds_per_turn = 19.2  # manual calibration
 physical_rows = 11
 
-brightness = 0.8
-
 each_rect_w = image_w / leds_per_turn
 each_rect_h = image_h / physical_rows
 
@@ -73,9 +71,9 @@ with open(output_path, "wb") as output_file:
             red, green, blue = average_rectangle(resized_image, left, top)
 
             first_byte = led_number * 3
-            colors[first_byte] = round(red * brightness)
-            colors[first_byte + 1] = round(green * brightness)
-            colors[first_byte + 2] = round(blue * brightness)
+            colors[first_byte] = round(red)
+            colors[first_byte + 1] = round(green)
+            colors[first_byte + 2] = round(blue)
 
         output_file.write(colors)
 
