@@ -1,0 +1,9 @@
+{
+    "python.analysis.typeCheckingMode": "standard",
+    "python.analysis.stubPath": "typings",
+    "python.analysis.typeshedPaths": ["typings"],
+    "python.analysis.extraPaths": ["typings", "src"],
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingModuleSource": "none"
+    }
+}
